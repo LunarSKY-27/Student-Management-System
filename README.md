@@ -25,15 +25,6 @@ file_manager.py - Save and Load JSON
 
 ui.py - Graphical User Interface
 
-main.py - Terminal Version
-
-Future Improvements
-
-- Better UI
-- OOP Version
-- Better Search
-- Better Update System
-
 Author
 
 Gaurav
